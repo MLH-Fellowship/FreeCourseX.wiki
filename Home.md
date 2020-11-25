@@ -19,3 +19,7 @@ Backend:
 Integrations:
 - GitHub Greeting Bot
 
+Testing
+Frontend
+- `testing-library` && Jest
+
